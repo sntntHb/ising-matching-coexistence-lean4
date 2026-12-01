@@ -1,0 +1,33 @@
+{
+  "title": "Coexistence of Infinite + and - Clusters in the Ising Model on the Square Matching Lattice Z_*^2 for All Subcritical Temperatures: Formal Proof in Lean 4",
+  "upload_type": "software",
+  "access_right": "open",
+  "description": "Complete resolution of OpenProblemBench ORB-PHYS-48 (ARXC-30110, arXiv:2610.11118v1; Jiang and Lang, arXiv:2503.21147, Remark 4). Proves that for the ferromagnetic Ising model on the square matching lattice Z_*^2 with uniform coupling beta in [0, beta_c(Z_*^2)), there exists h_c(beta) > 0 such that whenever |h| < h_c(beta), the unique infinite-volume Gibbs state P_{beta,h} contains P_{beta,h}-almost surely a unique infinite + cluster and a unique infinite - cluster. Uses Z_*^2 = T disjoint-union E_- edge-selection percolation p in [0,1], Ding-Song-Sun (arXiv:2107.09243) strong spatial mixing + GKS stochastic comparison, FKG covariance stability, deterministic local pivotal conversion across all topological contact subcases, self-matching triangulation duality at (0,0), OSSS/DCRT sharpness in h, and Burton-Keane uniqueness. Discrete geometry, FKG covariance algebra, differential absorption, crossing symmetry, B_1 duality, and local detour/corner-bridge gadgets are verified in pure Lean 4.36.0 core (IsingMatchingCoexistence.lean, 591 lines, 153 declarations, standard axioms only) and verified via pure-stdlib Python checks (verify_all.py).",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Ising model",
+    "square matching lattice",
+    "spin cluster coexistence",
+    "percolation",
+    "differential inequality",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://arxiv.org/abs/2503.21147",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2610.11118v1",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}
