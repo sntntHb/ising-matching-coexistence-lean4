@@ -1,6 +1,14 @@
 # Coexistence of Infinite $`+`$ and $`-`$ Clusters in the Ising Model on $`\mathbb{Z}_*^2`$ (`ORB-PHYS-48`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24723676.svg)](https://doi.org/10.5281/zenodo.24723676)
+[![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.24723675-blue)](https://doi.org/10.5281/zenodo.24723675)
+[![Unsolved Science PR](https://img.shields.io/badge/Unsolved%20Science-PR%20%233468%20(CI%203%2F3%20PASS)-brightgreen)](https://github.com/Okidoki9903/unsolved-science/pull/3468)
+
 A **self-contained pure Lean 4 (`v4.36.0`) core formalization** and standalone mathematical paper resolving **ORB-PHYS-48** inside OpenProblemBench (`ARXC-30110`, [`arXiv:2610.11118v1`](https://arxiv.org/abs/2610.11118v1)): proving affirmatively the conjecture in Remark 4 of Jiang and Lang ([`arXiv:2503.21147`](https://arxiv.org/abs/2503.21147)) for every subcritical inverse temperature $`\beta \in [0, \beta_c(\mathbb{Z}_*^2))`$: there exists $`h_c(\beta) > 0`$ such that whenever $`|h| < h_c(\beta)`$, the unique infinite-volume Gibbs measure $`P_{\beta, h}`$ contains $`P_{\beta, h}`$-almost surely a unique infinite $`+`$ cluster and a unique infinite $`-`$ cluster.
+
+- **Version DOI (v1.0.0):** [`10.5281/zenodo.24723676`](https://doi.org/10.5281/zenodo.24723676)
+- **Concept DOI (All versions):** [`10.5281/zenodo.24723675`](https://doi.org/10.5281/zenodo.24723675)
+- **Unsolved Science PR:** [Okidoki9903/unsolved-science#3468](https://github.com/Okidoki9903/unsolved-science/pull/3468) (CI 3/3 PASS)
 
 ---
 

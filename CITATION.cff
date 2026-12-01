@@ -5,8 +5,16 @@ type: software
 authors:
   - alias: "sntntHb"
 version: "1.0.0"
+doi: 10.5281/zenodo.24723676
 date-released: "2026-12-01"
 repository-code: "https://github.com/sntntHb/ising-matching-coexistence-lean4"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24723676
+    description: "Version 1.0.0 Zenodo DOI"
+  - type: doi
+    value: 10.5281/zenodo.24723675
+    description: "Concept Zenodo DOI (all versions)"
 license: "MIT"
 keywords:
   - "Ising model"
