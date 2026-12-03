@@ -1,5 +1,7 @@
 # Coexistence of Infinite $`+`$ and $`-`$ Clusters in the Ising Model on $`\mathbb{Z}_*^2`$ (`ORB-PHYS-48`)
 
+[![Verify Lean 4](https://github.com/sntntHb/ising-matching-coexistence-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/ising-matching-coexistence-lean4/actions/workflows/verify.yml)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24723676.svg)](https://doi.org/10.5281/zenodo.24723676)
 [![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.24723675-blue)](https://doi.org/10.5281/zenodo.24723675)
 [![Unsolved Science PR](https://img.shields.io/badge/Unsolved%20Science-PR%20%233468%20(CI%203%2F3%20PASS)-brightgreen)](https://github.com/Okidoki9903/unsolved-science/pull/3468)
